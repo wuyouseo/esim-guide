@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://wuyouseo.github.io/esim-guide/sitemap.xml
+Sitemap: https://esim.wuyouseo.com/sitemap.xml
